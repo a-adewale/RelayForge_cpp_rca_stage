@@ -1,0 +1,17 @@
+{
+  "generation": 14,
+  "rules": [
+    {
+      "prefix": "tenant2.orders.",
+      "destination": "orders-2"
+    },
+    {
+      "prefix": "tenant2.telemetry.",
+      "destination": "telemetry-2"
+    },
+    {
+      "prefix": "audit.",
+      "destination": "audit"
+    }
+  ]
+}
